@@ -1,4 +1,4 @@
-# H!red
+# HIRED
 
 H!red helps students and early-career applicants improve their résumés and browse job openings in India.
 
